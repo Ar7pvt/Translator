@@ -1,0 +1,32 @@
+.language-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.selector-label {
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.selector-select {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: white;
+  min-width: 180px;
+}
+
+.selector-select:focus {
+  outline: 2px solid #667eea;
+  border-color: #667eea;
+}
+
+@media (prefers-color-scheme: dark) {
+  .selector-select {
+    background-color: #2a2a2a;
+    border-color: #444;
+    color: #f0f0f0;
+  }
+}

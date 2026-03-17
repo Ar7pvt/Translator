@@ -1,0 +1,62 @@
+.record-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid #667eea;
+  background-color: white;
+  color: #667eea;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+}
+
+.record-button:hover:not(:disabled) {
+  background-color: #667eea;
+  color: white;
+  transform: scale(1.05);
+}
+
+.record-button.recording {
+  background-color: #e74c3c;
+  border-color: #e74c3c;
+  color: white;
+  animation: pulse 1.5s infinite;
+}
+
+.record-button:disabled {
+  border-color: #ccc;
+  color: #999;
+}
+
+.mic-icon {
+  width: 48px;
+  height: 48px;
+}
+
+.button-text {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .record-button {
+    background-color: #2a2a2a;
+  }
+  .record-button:hover:not(:disabled) {
+    background-color: #667eea;
+  }
+}
